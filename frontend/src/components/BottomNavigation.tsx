@@ -6,7 +6,7 @@ export default function BottomNavigation() {
   const navigate = useNavigate();
 
   const navItems = [
-    { id: 'home', label: 'Trang chủ', icon: Home, path: '/' },
+    { id: 'home', label: 'Trang chủ', icon: Home, path: '/wallet' },
     { id: 'cards', label: 'Thẻ', icon: CreditCard, path: '/cards' },
     { id: 'history', label: 'Lịch sử', icon: BarChart3, path: '/history' },
     { id: 'profile', label: 'Cá nhân', icon: User, path: '/profile' },
